@@ -1,0 +1,19 @@
+{
+  "launcher_version": "1.0.0",
+  "instancias": [
+    {
+      "id": "prueba-188",
+      "sigla": "1.8",
+      "icono_url": "",
+      "nombre": "Prueba 1.8.8",
+      "mc_version": "1.8.8",
+      "loader": "vanilla",
+      "loader_version": "",
+      "version_texto": "1.8.8 VANILLA",
+      "descripcion": "Instancia oficial de prueba de EZStudios.",
+      "fondo_url": "",
+      "modpack_url": "",
+      "modpack_version": "1.0"
+    }
+  ]
+}
