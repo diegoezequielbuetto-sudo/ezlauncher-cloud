@@ -12,6 +12,22 @@
       "version_texto": "1.8.8 VANILLA",
       "descripcion": "Instancia oficial de prueba de EZStudios.",
       "fondo_url": "",
+      "server_ip": "",
+      "modpack_url": "",
+      "modpack_version": "1.0"
+    },
+    {
+      "id": "survival-vanilla",
+      "sigla": "SV",
+      "icono_url": "",
+      "nombre": "Survival Vanilla",
+      "mc_version": "1.20.4",
+      "loader": "vanilla",
+      "loader_version": "",
+      "version_texto": "1.20.4 VANILLA",
+      "descripcion": "Nueva instancia agregada desde GitHub en tiempo real.",
+      "fondo_url": "",
+      "server_ip": "mc.hypixel.net",
       "modpack_url": "",
       "modpack_version": "1.0"
     }
