@@ -42,9 +42,9 @@
       "version_texto": "moddeado ",
       "descripcion": "Primer intento de un modpack en EZLauncher",
       "fondo_url": "",
-      "server_ip": "mc.hypixel.net",
-      "modpack_url": "",
-      "modpack_version": "1.0"
+      "server_ip": "",
+      "modpack_url": "https://github.com/diegoezequielbuetto-sudo/ezlauncher-cloud/raw/main/modpacks.zip",
+      "modpack_version": "1.1"
     }
   ]
 }
