@@ -30,6 +30,21 @@
       "server_ip": "mc.hypixel.net",
       "modpack_url": "",
       "modpack_version": "1.0"
+    },
+     {
+      "id": "fancy-menu-prueba",
+      "sigla": "FM",
+      "icono_url": "",
+      "nombre": "Primer prueba mds",
+      "mc_version": "1.16.5,
+      "loader": "fabric",
+      "loader_version": "0.20.1",
+      "version_texto": "moddeado ",
+      "descripcion": "Primer intento de un modpack en EZLauncher",
+      "fondo_url": "",
+      "server_ip": "mc.hypixel.net",
+      "modpack_url": "",
+      "modpack_version": "1.0"
     }
   ]
 }
