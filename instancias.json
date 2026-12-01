@@ -24,10 +24,10 @@
       "mc_version": "1.19.2",
       "loader": "vanilla",
       "loader_version": "",
-      "version_texto": "1.20.4 VANILLA",
+      "version_texto": "1.19.2 VANILLA",
       "descripcion": "Nueva instancia agregada desde GitHub en tiempo real.",
       "fondo_url": "",
-      "server_ip": "",
+      "server_ip": "localhost",
       "modpack_url": "",
       "modpack_version": "1.0"
     },
