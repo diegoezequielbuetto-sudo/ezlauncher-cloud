@@ -17,6 +17,21 @@
       "modpack_version": "1.0"
     },
     {
+      "id": "z",
+      "sigla": "zz",
+      "icono_url": "",
+      "nombre": "aaz",
+      "mc_version": "26.1.2",
+      "loader": "vanilla",
+      "loader_version": "",
+      "version_texto": "a",
+      "descripcion": "Nueva instancia agregada desde GitHub en tiempo real.",
+      "fondo_url": "",
+      "server_ip": "",
+      "modpack_url": "",
+      "modpack_version": "1.0"
+    },
+    {
       "id": "prueba_paper",
       "sigla": "P.P",
       "icono_url": "",
